@@ -17,6 +17,14 @@ npm run preview    # Build lokal ansehen
 npm test           # Mapgen-, Struktur-, Szenen- und Shader-Tests (ohne Browser)
 ```
 
+## CI & GitHub Pages
+
+Bei jedem Push führt GitHub Actions (`.github/workflows/build.yml`) `npm ci`, `npm test`
+und `npm run build` aus; `dist/` liegt 14 Tage als Artefakt bereit. Pushes auf `main`
+werden zusätzlich automatisch auf GitHub Pages veröffentlicht:
+
+**https://herbertkickelt.github.io/eldoria-web/**
+
 ## Steuerung
 
 | Eingabe | Wirkung |
