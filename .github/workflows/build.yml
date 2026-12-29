@@ -1,0 +1,77 @@
+name: Build Web
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: Kompilieren & Testen
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Quellen auschecken
+        uses: actions/checkout@v7
+
+      - name: Node einrichten
+        uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          cache: npm
+
+      - name: Abhängigkeiten installieren
+        run: npm ci
+
+      - name: Tests (Mapgen, Strukturen, Szene, Shader)
+        run: npm test
+
+      - name: Produktionsbuild (Vite)
+        run: npm run build
+
+      - name: dist als Artefakt hochladen
+        uses: actions/upload-artifact@v7
+        with:
+          name: dist
+          path: dist
+          retention-days: 14
+          if-no-files-found: error
+
+  deploy:
+    name: Auf GitHub Pages veröffentlichen
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: dist aus dem Build-Job übernehmen
+        uses: actions/download-artifact@v8
+        with:
+          name: dist
+          path: dist
+
+      - name: Pages konfigurieren
+        uses: actions/configure-pages@v6
+
+      - name: Seiten-Artefakt hochladen
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+
+      - name: Bereitstellen
+        id: deployment
+        uses: actions/deploy-pages@v5
