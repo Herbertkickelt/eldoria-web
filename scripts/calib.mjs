@@ -1,0 +1,11 @@
+import { ValueNoise } from '../src/core/rng.js';
+const n = new ValueNoise(12345);
+const vals = [];
+for (let i = 0; i < 20000; i++) vals.push(n.fbm(Math.random()*30, Math.random()*30, 4));
+vals.sort((a,b)=>a-b);
+const q = (p) => vals[Math.floor(p*vals.length)].toFixed(3);
+console.log('fbm(4) percentiles p5/p10/p20/p30/p50/p80/p95:', [0.05,0.1,0.2,0.3,0.5,0.8,0.95].map(q).join(' '));
+const r = [];
+for (let i = 0; i < 20000; i++) r.push(n.ridged(Math.random()*30, Math.random()*30, 4));
+r.sort((a,b)=>a-b);
+console.log('ridged(4) percentiles p50/p80/p90/p95/p98:', [0.5,0.8,0.9,0.95,0.98].map(p=>r[Math.floor(p*r.length)].toFixed(3)).join(' '));

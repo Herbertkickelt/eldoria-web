@@ -1,0 +1,2633 @@
+{
+ "source": "Eldoria Warlords: DefaultContent + 5 Expansion-Packs, ID-gemerged",
+ "factions": [
+  {
+   "id": "sonnenbund",
+   "name": "Sonnenbund",
+   "description": "Ritterliche Orden der letzten Lichtfesten. Stolz, diszipliniert, unbeugsam.",
+   "moraleBonus": 1,
+   "luckBonus": 0
+  },
+  {
+   "id": "aschenpakt",
+   "name": "Aschenpakt",
+   "description": "Geschmiedet aus dem Splitterfall: Dämonenlorden, die Asche und Seele gleich preisen.",
+   "moraleBonus": 0,
+   "luckBonus": 0
+  },
+  {
+   "id": "wellenreich",
+   "name": "Wellenreich",
+   "description": "Das Volk der ersten Flut kämpft mit Gezeiten, Sturm und Perlenlicht. Was die See geformt hat, zerbricht nicht leicht.",
+   "moraleBonus": 0,
+   "luckBonus": 1,
+   "balanceFactor": 1.05
+  },
+  {
+   "id": "himmelsschmiede",
+   "name": "Himmelsschmiede",
+   "description": "Runenmeister formen Eisen, Feuer und Äther zu lebendem Stahl. Ihre Heere aus Wichten, Kanonen und Kolossen brechen jede Mauer.",
+   "moraleBonus": 1,
+   "luckBonus": 0,
+   "balanceFactor": 0.95
+  },
+  {
+   "id": "drachenkult",
+   "name": "Drachenkult",
+   "description": "Am Schwellenberg schüren Glutpriester das Feuer des schlummernden Urdrachen. Wer dem Kult folgt, kämpft mit Wyvern, Magmakolossen und der Aschedrache selbst.",
+   "moraleBonus": 1,
+   "luckBonus": 0,
+   "balanceFactor": 0.95
+  },
+  {
+   "id": "pilzwald",
+   "name": "Pilzwald",
+   "description": "Unter leuchtenden Hüten wächst das Bewusstsein des Waldes: ein Myzel, das träumt, heilt und kämpft. Die Völker des Pilzwaldes folgen dem Sternenlicht in ihren Kappen.",
+   "moraleBonus": 0,
+   "luckBonus": 1,
+   "balanceFactor": 0.95
+  },
+  {
+   "id": "schattenkrone",
+   "name": "Schattenkrone",
+   "description": "Dunkle Elfen aus den Tiefen: Intrige, Klinge und Nebelhydra.",
+   "moraleBonus": 0,
+   "luckBonus": 0,
+   "balanceFactor": 0.88
+  },
+  {
+   "id": "graufurten",
+   "name": "Graufurten",
+   "description": "Orkstämme der Aschenberge: rohe Stärke, Wölfe und Kriegstrance.",
+   "moraleBonus": 1,
+   "luckBonus": -1,
+   "balanceFactor": 0.9
+  },
+  {
+   "id": "arkanturn",
+   "name": "Arkanturn",
+   "description": "Magier des reinsten Wissens: Golems, Dschinns und Sternenblitze.",
+   "moraleBonus": 0,
+   "luckBonus": 1,
+   "balanceFactor": 0.88
+  },
+  {
+   "id": "staubzeit",
+   "name": "Staubzeit-Bruderschaft",
+   "moraleBonus": 0,
+   "luckBonus": 0,
+   "description": "Sand, Verfall, Verwitterung. Die Bruderschaft zermürbt: Ihre Reihen werden über lange Kämpfe stärker, während Feinde unter Rost und Erosion leiden.",
+   "balanceFactor": 0.95
+  },
+  {
+   "id": "mondbastion",
+   "name": "Mondbastion",
+   "moraleBonus": 1,
+   "luckBonus": 0,
+   "description": "Zyklen, Gezeiten, Mondphasen. Schubkraft und Heilung oszillieren mit dem Mond – bei Neumond die Abwehrsiegel, bei Vollmond die Zaubermacht.",
+   "balanceFactor": 0.97
+  },
+  {
+   "id": "erdharz",
+   "name": "Erdharz-Bastion",
+   "moraleBonus": 1,
+   "luckBonus": 0,
+   "description": "Tiefe Bergwerke, Harz, Tunnelfeste. Die Erdharz-Bastion ist die Schild-Fraktion: höchste Verteidigung, günstige Truppen, Boni auf Minen und Festungsverteidigung.",
+   "balanceFactor": 0.93
+  },
+  {
+   "id": "mistfall",
+   "name": "Nebelfall",
+   "moraleBonus": -1,
+   "luckBonus": 0,
+   "description": "Untote Schatten aus den Mooren des Splitterfalls. Ihre Legion ermüdet nicht, verwäst nicht – und zermürbt jeden Widerstand.",
+   "balanceFactor": 0.95
+  },
+  {
+   "id": "thornwatch",
+   "name": "Dornenwacht",
+   "moraleBonus": 0,
+   "luckBonus": 1,
+   "description": "Waldläufer und Hainhüter der Dornengrenze. Schnelle Klingen, schärfere Augen – wer sie jagt, läuft in die Falle."
+  }
+ ],
+ "scenarios": [
+  {
+   "id": "first_sparks",
+   "name": "Erste Funken",
+   "description": "Lichtwacht gegen Glutfeste: Wer die Minen der Vorlande hält, hält die Woche.",
+   "mapW": 28,
+   "mapH": 20,
+   "seed": 0,
+   "players": [
+    {
+     "color": "BLUE",
+     "name": "Spieler",
+     "factionId": "sonnenbund",
+     "isHuman": true,
+     "heroDefId": "alaric_dawnblade",
+     "townName": "Lichtwacht",
+     "startResources": {
+      "GOLD": 5000,
+      "WOOD": 20,
+      "ORE": 20
+     }
+    },
+    {
+     "color": "RED",
+     "name": "Glutlegion",
+     "factionId": "aschenpakt",
+     "isHuman": false,
+     "heroDefId": "malgar_souldrinker",
+     "townName": "Glutfeste",
+     "startResources": {
+      "GOLD": 5000,
+      "WOOD": 20,
+      "ORE": 20
+     }
+    }
+   ],
+   "proc": {
+    "goldMines": 2,
+    "sawmills": 2,
+    "orePits": 2,
+    "crystalMines": 1,
+    "gemMines": 1,
+    "aetherMines": 1,
+    "piles": 8,
+    "chests": 5,
+    "artifacts": 3,
+    "guards": 9,
+    "guardPowerBase": 120,
+    "guardPowerScale": 90
+   },
+   "dayLimit": null
+  },
+  {
+   "id": "ashen_march",
+   "name": "Aschenmarsch",
+   "description": "Drei Banner im Sturm: Du, die Glutlegion und der Verratene Orden. Nur einer hält die Vorlande.",
+   "mapW": 35,
+   "mapH": 25,
+   "seed": 0,
+   "players": [
+    {
+     "color": "BLUE",
+     "name": "Spieler",
+     "factionId": "sonnenbund",
+     "isHuman": true,
+     "heroDefId": "seraphina_lightveil",
+     "townName": "Lichtwacht",
+     "startResources": {
+      "GOLD": 6000,
+      "WOOD": 25,
+      "ORE": 25,
+      "CRYSTAL": 2
+     }
+    },
+    {
+     "color": "RED",
+     "name": "Glutlegion",
+     "factionId": "aschenpakt",
+     "isHuman": false,
+     "heroDefId": "malgar_souldrinker",
+     "townName": "Glutfeste",
+     "startResources": {
+      "GOLD": 6000,
+      "WOOD": 25,
+      "ORE": 25,
+      "CRYSTAL": 2
+     }
+    },
+    {
+     "color": "GREEN",
+     "name": "Verräter-Orden",
+     "factionId": "sonnenbund",
+     "isHuman": false,
+     "heroDefId": "alaric_dawnblade",
+     "townName": "Sankt Wacht",
+     "startResources": {
+      "GOLD": 6000,
+      "WOOD": 25,
+      "ORE": 25,
+      "CRYSTAL": 2
+     }
+    }
+   ],
+   "proc": {
+    "goldMines": 3,
+    "sawmills": 3,
+    "orePits": 3,
+    "crystalMines": 2,
+    "gemMines": 2,
+    "aetherMines": 2,
+    "piles": 12,
+    "chests": 8,
+    "artifacts": 5,
+    "guards": 14,
+    "guardPowerBase": 160,
+    "guardPowerScale": 110
+   },
+   "dayLimit": null
+  },
+  {
+   "id": "throne_duel",
+   "name": "Thronduell (Hotseat)",
+   "description": "Zwei Spieler, ein Gerät: Reicht das Gerät herum und entscheidet, wer Eldorias Vorlande regiert.",
+   "mapW": 21,
+   "mapH": 15,
+   "seed": 0,
+   "players": [
+    {
+     "color": "BLUE",
+     "name": "Spieler 1",
+     "factionId": "sonnenbund",
+     "isHuman": true,
+     "heroDefId": "alaric_dawnblade",
+     "townName": "Lichtwacht",
+     "startResources": {
+      "GOLD": 5000,
+      "WOOD": 20,
+      "ORE": 20
+     }
+    },
+    {
+     "color": "RED",
+     "name": "Spieler 2",
+     "factionId": "aschenpakt",
+     "isHuman": true,
+     "heroDefId": "malgar_souldrinker",
+     "townName": "Glutfeste",
+     "startResources": {
+      "GOLD": 5000,
+      "WOOD": 20,
+      "ORE": 20
+     }
+    }
+   ],
+   "proc": {
+    "goldMines": 2,
+    "sawmills": 2,
+    "orePits": 2,
+    "crystalMines": 1,
+    "gemMines": 1,
+    "aetherMines": 1,
+    "piles": 8,
+    "chests": 6,
+    "artifacts": 4,
+    "guards": 10,
+    "guardPowerBase": 130,
+    "guardPowerScale": 95
+   },
+   "dayLimit": null
+  },
+  {
+   "id": "tide_of_ruin",
+   "name": "Flut des Verfalls",
+   "description": "Aschenlegionen brennen die Küsten nieder. Wecke die erste Flut und kehre den Verfall gegen seine Urheber.",
+   "mapW": 17,
+   "mapH": 13,
+   "seed": 1101,
+   "players": [
+    {
+     "color": "BLUE",
+     "name": "Spieler",
+     "factionId": "wellenreich",
+     "isHuman": true,
+     "heroDefId": "nerissa_tidecaller",
+     "townName": "Perlennest",
+     "startResources": {
+      "GOLD": 5000,
+      "WOOD": 20,
+      "ORE": 20
+     }
+    },
+    {
+     "color": "RED",
+     "name": "Glutlegion",
+     "factionId": "aschenpakt",
+     "isHuman": false,
+     "heroDefId": "vorgath_ashtooth",
+     "townName": "Glutfeste",
+     "startResources": {
+      "GOLD": 5000,
+      "WOOD": 20,
+      "ORE": 20
+     }
+    }
+   ],
+   "proc": {
+    "goldMines": 2,
+    "sawmills": 1,
+    "orePits": 1,
+    "crystalMines": 1,
+    "gemMines": 1,
+    "aetherMines": 1,
+    "piles": 5,
+    "chests": 3,
+    "artifacts": 2,
+    "guards": 6,
+    "guardPowerBase": 100,
+    "guardPowerScale": 70
+   },
+   "dayLimit": null
+  },
+  {
+   "id": "storm_reach",
+   "name": "Sturmküste",
+   "description": "Grabwächter des Nebelfalls besetzen die Küstentempel. Erobere die Sturmküste und singe den zweiten Vers.",
+   "mapW": 21,
+   "mapH": 15,
+   "seed": 1102,
+   "players": [
+    {
+     "color": "BLUE",
+     "name": "Spieler",
+     "factionId": "wellenreich",
+     "isHuman": true,
+     "heroDefId": "nerissa_tidecaller",
+     "townName": "Perlennest",
+     "startResources": {
+      "GOLD": 6000,
+      "WOOD": 20,
+      "ORE": 20
+     }
+    },
+    {
+     "color": "RED",
+     "name": "Nebelfall",
+     "factionId": "mistfall",
+     "isHuman": false,
+     "heroDefId": "morwen_duskwhisper",
+     "townName": "Nebelhort",
+     "startResources": {
+      "GOLD": 6000,
+      "WOOD": 20,
+      "ORE": 20
+     }
+    }
+   ],
+   "proc": {
+    "goldMines": 2,
+    "sawmills": 2,
+    "orePits": 2,
+    "crystalMines": 1,
+    "gemMines": 1,
+    "aetherMines": 1,
+    "piles": 8,
+    "chests": 5,
+    "artifacts": 3,
+    "guards": 9,
+    "guardPowerBase": 120,
+    "guardPowerScale": 90
+   },
+   "dayLimit": null
+  },
+  {
+   "id": "abyssal_gate",
+   "name": "Tor zum Abgrund",
+   "description": "Das letzte Siegel des Abgrundtors wankt. Die Dornenwacht versperrt den Weg zur Schwelle der Tiefe.",
+   "mapW": 21,
+   "mapH": 15,
+   "seed": 1103,
+   "players": [
+    {
+     "color": "BLUE",
+     "name": "Spieler",
+     "factionId": "wellenreich",
+     "isHuman": true,
+     "heroDefId": "nerissa_tidecaller",
+     "townName": "Perlennest",
+     "startResources": {
+      "GOLD": 6500,
+      "WOOD": 20,
+      "ORE": 20
+     }
+    },
+    {
+     "color": "RED",
+     "name": "Dornenwacht",
+     "factionId": "thornwatch",
+     "isHuman": false,
+     "heroDefId": "elara_thornheart",
+     "townName": "Dornenhain",
+     "startResources": {
+      "GOLD": 6500,
+      "WOOD": 20,
+      "ORE": 20
+     }
+    }
+   ],
+   "proc": {
+    "goldMines": 2,
+    "sawmills": 2,
+    "orePits": 2,
+    "crystalMines": 1,
+    "gemMines": 1,
+    "aetherMines": 1,
+    "piles": 9,
+    "chests": 5,
+    "artifacts": 3,
+    "guards": 10,
+    "guardPowerBase": 130,
+    "guardPowerScale": 95
+   },
+   "dayLimit": null
+  },
+  {
+   "id": "wrath_of_leviathan",
+   "name": "Zorn des Leviathan",
+   "description": "Vier Mächte ringen um die endgültige Herrschaft über die Gewässer Eldorias. Nur die Urflut entscheidet.",
+   "mapW": 25,
+   "mapH": 17,
+   "seed": 1104,
+   "players": [
+    {
+     "color": "BLUE",
+     "name": "Spieler",
+     "factionId": "wellenreich",
+     "isHuman": true,
+     "heroDefId": "nerissa_tidecaller",
+     "townName": "Perlennest",
+     "startResources": {
+      "GOLD": 8000,
+      "WOOD": 30,
+      "ORE": 30
+     }
+    },
+    {
+     "color": "RED",
+     "name": "Himmelsschmiede",
+     "factionId": "himmelsschmiede",
+     "isHuman": false,
+     "heroDefId": "aldgrim_runevoice",
+     "townName": "Runenwall",
+     "startResources": {
+      "GOLD": 8000,
+      "WOOD": 25,
+      "ORE": 25
+     }
+    },
+    {
+     "color": "GREEN",
+     "name": "Nebelfall",
+     "factionId": "mistfall",
+     "isHuman": false,
+     "heroDefId": "lysandra_palehand",
+     "townName": "Knochengarten",
+     "startResources": {
+      "GOLD": 7500,
+      "WOOD": 25,
+      "ORE": 25
+     }
+    },
+    {
+     "color": "YELLOW",
+     "name": "Aschenpakt",
+     "factionId": "aschenpakt",
+     "isHuman": false,
+     "heroDefId": "rhazgar_firemaw",
+     "townName": "Aschenkrater",
+     "startResources": {
+      "GOLD": 7500,
+      "WOOD": 25,
+      "ORE": 25
+     }
+    }
+   ],
+   "proc": {
+    "goldMines": 3,
+    "sawmills": 2,
+    "orePits": 3,
+    "crystalMines": 2,
+    "gemMines": 2,
+    "aetherMines": 1,
+    "piles": 12,
+    "chests": 7,
+    "artifacts": 5,
+    "guards": 12,
+    "guardPowerBase": 150,
+    "guardPowerScale": 110
+   },
+   "dayLimit": null
+  },
+  {
+   "id": "sparks_of_the_forge",
+   "name": "Funken der Schmiede",
+   "description": "Die Sonnenmiliz stürmt die Bergpässe der Schmiede. Entfache die erste Funke und wirf die Banner zurück.",
+   "mapW": 17,
+   "mapH": 13,
+   "seed": 1105,
+   "players": [
+    {
+     "color": "BLUE",
+     "name": "Spieler",
+     "factionId": "himmelsschmiede",
+     "isHuman": true,
+     "heroDefId": "grimbold_anvilfist",
+     "townName": "Kernschmiede",
+     "startResources": {
+      "GOLD": 5000,
+      "WOOD": 20,
+      "ORE": 20
+     }
+    },
+    {
+     "color": "RED",
+     "name": "Lichtlegion",
+     "factionId": "sonnenbund",
+     "isHuman": false,
+     "heroDefId": "alaric_dawnblade",
+     "townName": "Morgenfeste",
+     "startResources": {
+      "GOLD": 5000,
+      "WOOD": 20,
+      "ORE": 20
+     }
+    }
+   ],
+   "proc": {
+    "goldMines": 2,
+    "sawmills": 1,
+    "orePits": 1,
+    "crystalMines": 1,
+    "gemMines": 1,
+    "aetherMines": 1,
+    "piles": 5,
+    "chests": 3,
+    "artifacts": 2,
+    "guards": 6,
+    "guardPowerBase": 100,
+    "guardPowerScale": 70
+   },
+   "dayLimit": null
+  },
+  {
+   "id": "iron_tide",
+   "name": "Eiserne Flut (Hotseat)",
+   "description": "Heißes Eisen gegen kalte Gezeiten: Zwei Spieler, ein Küstenstreifen, kein Pardon.",
+   "mapW": 21,
+   "mapH": 15,
+   "seed": 1106,
+   "players": [
+    {
+     "color": "BLUE",
+     "name": "Spieler 1",
+     "factionId": "wellenreich",
+     "isHuman": true,
+     "heroDefId": "kordan_wavebreaker",
+     "townName": "Brandungsfeste",
+     "startResources": {
+      "GOLD": 6000,
+      "WOOD": 20,
+      "ORE": 20
+     }
+    },
+    {
+     "color": "RED",
+     "name": "Spieler 2",
+     "factionId": "himmelsschmiede",
+     "isHuman": true,
+     "heroDefId": "hilda_steelheart",
+     "townName": "Stahlschild",
+     "startResources": {
+      "GOLD": 6000,
+      "WOOD": 20,
+      "ORE": 20
+     }
+    }
+   ],
+   "proc": {
+    "goldMines": 2,
+    "sawmills": 2,
+    "orePits": 2,
+    "crystalMines": 1,
+    "gemMines": 1,
+    "aetherMines": 1,
+    "piles": 8,
+    "chests": 5,
+    "artifacts": 3,
+    "guards": 9,
+    "guardPowerBase": 125,
+    "guardPowerScale": 95
+   },
+   "dayLimit": null
+  },
+  {
+   "id": "brandungsfeuer",
+   "name": "Brandungsfeuer",
+   "description": "Ertrunkene steigen aus dem Nebel der Brandung. Halte die Gezeitenwarte am Perlensund, ehe das Auge der Tiefe ganz erwacht.",
+   "mapW": 17,
+   "mapH": 13,
+   "seed": 3101,
+   "players": [
+    {
+     "color": "BLUE",
+     "name": "Spieler",
+     "factionId": "wellenreich",
+     "isHuman": true,
+     "heroDefId": "nerissa_tidecaller",
+     "townName": "Gezeitenwarte",
+     "startResources": {
+      "GOLD": 5000,
+      "WOOD": 20,
+      "ORE": 20
+     }
+    },
+    {
+     "color": "RED",
+     "name": "Die Ertrunkenen",
+     "factionId": "mistfall",
+     "isHuman": false,
+     "heroDefId": "roderic_gravefang",
+     "townName": "Versunkenhof",
+     "startResources": {
+      "GOLD": 5000,
+      "WOOD": 20,
+      "ORE": 20
+     }
+    }
+   ],
+   "proc": {
+    "goldMines": 2,
+    "sawmills": 1,
+    "orePits": 1,
+    "crystalMines": 1,
+    "gemMines": 1,
+    "aetherMines": 1,
+    "piles": 5,
+    "chests": 3,
+    "artifacts": 2,
+    "guards": 6,
+    "guardPowerBase": 100,
+    "guardPowerScale": 70
+   },
+   "dayLimit": null
+  },
+  {
+   "id": "glutgeburt",
+   "name": "Glutgeburt",
+   "description": "Der Drachenkult erwacht am Schwellenberg. Führe Torgar Glutfaust gegen die Lichtlegion und entreiße dem Morgenwall die erste Glut.",
+   "mapW": 21,
+   "mapH": 15,
+   "seed": 3102,
+   "players": [
+    {
+     "color": "BLUE",
+     "name": "Spieler",
+     "factionId": "drachenkult",
+     "isHuman": true,
+     "heroDefId": "torgar_emberfist",
+     "townName": "Aschewacht",
+     "startResources": {
+      "GOLD": 5500,
+      "WOOD": 20,
+      "ORE": 20
+     }
+    },
+    {
+     "color": "RED",
+     "name": "Lichtlegion",
+     "factionId": "sonnenbund",
+     "isHuman": false,
+     "heroDefId": "gereon_lightfist",
+     "townName": "Morgenwall",
+     "startResources": {
+      "GOLD": 5500,
+      "WOOD": 20,
+      "ORE": 20
+     }
+    }
+   ],
+   "proc": {
+    "goldMines": 2,
+    "sawmills": 2,
+    "orePits": 2,
+    "crystalMines": 1,
+    "gemMines": 1,
+    "aetherMines": 1,
+    "piles": 8,
+    "chests": 5,
+    "artifacts": 3,
+    "guards": 9,
+    "guardPowerBase": 120,
+    "guardPowerScale": 90
+   },
+   "dayLimit": null
+  },
+  {
+   "id": "schuppenpfad",
+   "name": "Schuppenpfad",
+   "description": "Nebel und Dornen sperren den Pfad zum Herzen des Berges. Brich durch Morwens Nebelheer und Corins Dornenwacht – der Schlafende wartet.",
+   "mapW": 21,
+   "mapH": 15,
+   "seed": 3103,
+   "players": [
+    {
+     "color": "BLUE",
+     "name": "Spieler",
+     "factionId": "drachenkult",
+     "isHuman": true,
+     "heroDefId": "torgar_emberfist",
+     "townName": "Schuppenhort",
+     "startResources": {
+      "GOLD": 6000,
+      "WOOD": 20,
+      "ORE": 20
+     }
+    },
+    {
+     "color": "RED",
+     "name": "Nebelheer",
+     "factionId": "mistfall",
+     "isHuman": false,
+     "heroDefId": "morwen_duskwhisper",
+     "townName": "Nebelgrund",
+     "startResources": {
+      "GOLD": 6000,
+      "WOOD": 20,
+      "ORE": 20
+     }
+    },
+    {
+     "color": "GREEN",
+     "name": "Dornenwacht",
+     "factionId": "thornwatch",
+     "isHuman": false,
+     "heroDefId": "corin_greenarrow",
+     "townName": "Dornwall",
+     "startResources": {
+      "GOLD": 6000,
+      "WOOD": 20,
+      "ORE": 20
+     }
+    }
+   ],
+   "proc": {
+    "goldMines": 2,
+    "sawmills": 2,
+    "orePits": 2,
+    "crystalMines": 2,
+    "gemMines": 1,
+    "aetherMines": 1,
+    "piles": 9,
+    "chests": 5,
+    "artifacts": 3,
+    "guards": 10,
+    "guardPowerBase": 130,
+    "guardPowerScale": 95
+   },
+   "dayLimit": null
+  },
+  {
+   "id": "aether_veins",
+   "name": "Die Ätheradern",
+   "description": "Die Gluthorde gräbt nach den Ätheradern unter der Wolkenesse. Grimbold Ambossfaust muss sie brechen, ehe die Esse der Schmiede erstickt.",
+   "mapW": 21,
+   "mapH": 15,
+   "seed": 3104,
+   "players": [
+    {
+     "color": "BLUE",
+     "name": "Spieler",
+     "factionId": "himmelsschmiede",
+     "isHuman": true,
+     "heroDefId": "grimbold_anvilfist",
+     "townName": "Wolkenesse",
+     "startResources": {
+      "GOLD": 6000,
+      "WOOD": 20,
+      "ORE": 20
+     }
+    },
+    {
+     "color": "RED",
+     "name": "Gluthorde",
+     "factionId": "drachenkult",
+     "isHuman": false,
+     "heroDefId": "valerian_dragonscall",
+     "townName": "Glutkaverne",
+     "startResources": {
+      "GOLD": 6000,
+      "WOOD": 20,
+      "ORE": 20
+     }
+    },
+    {
+     "color": "GREEN",
+     "name": "Aschenlegion",
+     "factionId": "aschenpakt",
+     "isHuman": false,
+     "heroDefId": "lilith_emberveil",
+     "townName": "Schlackenburg",
+     "startResources": {
+      "GOLD": 6000,
+      "WOOD": 20,
+      "ORE": 20
+     }
+    }
+   ],
+   "proc": {
+    "goldMines": 2,
+    "sawmills": 2,
+    "orePits": 2,
+    "crystalMines": 1,
+    "gemMines": 1,
+    "aetherMines": 1,
+    "piles": 8,
+    "chests": 5,
+    "artifacts": 3,
+    "guards": 10,
+    "guardPowerBase": 125,
+    "guardPowerScale": 92
+   },
+   "dayLimit": null
+  },
+  {
+   "id": "cinders_vs_spores",
+   "name": "Glut gegen Sporen (Hotseat)",
+   "description": "Zwei neue Mächte erheben sich: der Kult am Schwellenberg und der Wald unter den Sternen. Reicht das Gerät herum und entscheidet, wem die Zukunft gehört.",
+   "mapW": 25,
+   "mapH": 17,
+   "seed": 3105,
+   "players": [
+    {
+     "color": "BLUE",
+     "name": "Spieler 1",
+     "factionId": "drachenkult",
+     "isHuman": true,
+     "heroDefId": "valeska_ashblade",
+     "townName": "Aschethron",
+     "startResources": {
+      "GOLD": 7000,
+      "WOOD": 25,
+      "ORE": 25
+     }
+    },
+    {
+     "color": "RED",
+     "name": "Spieler 2",
+     "factionId": "pilzwald",
+     "isHuman": true,
+     "heroDefId": "grom_capstone",
+     "townName": "Sporenthron",
+     "startResources": {
+      "GOLD": 7000,
+      "WOOD": 25,
+      "ORE": 25
+     }
+    }
+   ],
+   "proc": {
+    "goldMines": 3,
+    "sawmills": 3,
+    "orePits": 3,
+    "crystalMines": 2,
+    "gemMines": 2,
+    "aetherMines": 2,
+    "piles": 12,
+    "chests": 8,
+    "artifacts": 5,
+    "guards": 14,
+    "guardPowerBase": 160,
+    "guardPowerScale": 110
+   },
+   "dayLimit": null
+  },
+  {
+   "id": "ember_god_throne",
+   "name": "Thron des Glutgottes",
+   "description": "Vier Mächte ringen am Schwellenberg um den Thron aus Schlacke. Nur wer oben steht, wenn der Glutgott erwacht, wird von ihm erhört.",
+   "mapW": 25,
+   "mapH": 17,
+   "seed": 3106,
+   "players": [
+    {
+     "color": "BLUE",
+     "name": "Spieler",
+     "factionId": "drachenkult",
+     "isHuman": true,
+     "heroDefId": "torgar_emberfist",
+     "townName": "Schwelkuppe",
+     "startResources": {
+      "GOLD": 7000,
+      "WOOD": 25,
+      "ORE": 25,
+      "CRYSTAL": 2
+     }
+    },
+    {
+     "color": "RED",
+     "name": "Traumheer",
+     "factionId": "pilzwald",
+     "isHuman": false,
+     "heroDefId": "briony_starcap",
+     "townName": "Tiefenhain",
+     "startResources": {
+      "GOLD": 7000,
+      "WOOD": 25,
+      "ORE": 25,
+      "CRYSTAL": 2
+     }
+    },
+    {
+     "color": "GREEN",
+     "name": "Runenheer",
+     "factionId": "himmelsschmiede",
+     "isHuman": false,
+     "heroDefId": "sigrid_aetherforge",
+     "townName": "Wolkenwerk",
+     "startResources": {
+      "GOLD": 7000,
+      "WOOD": 25,
+      "ORE": 25,
+      "CRYSTAL": 2
+     }
+    },
+    {
+     "color": "YELLOW",
+     "name": "Aschenhorde",
+     "factionId": "aschenpakt",
+     "isHuman": false,
+     "heroDefId": "rhazgar_firemaw",
+     "townName": "Schlackenturm",
+     "startResources": {
+      "GOLD": 7000,
+      "WOOD": 25,
+      "ORE": 25,
+      "CRYSTAL": 2
+     }
+    }
+   ],
+   "proc": {
+    "goldMines": 3,
+    "sawmills": 3,
+    "orePits": 3,
+    "crystalMines": 2,
+    "gemMines": 2,
+    "aetherMines": 2,
+    "piles": 12,
+    "chests": 8,
+    "artifacts": 5,
+    "guards": 14,
+    "guardPowerBase": 160,
+    "guardPowerScale": 110
+   },
+   "dayLimit": null
+  },
+  {
+   "id": "shadow_throne",
+   "name": "Schatten über dem Thron",
+   "description": "Die Schattenkrone erhebt sich aus der Tiefe – ihr erstes Ziel: die Aschenberge.",
+   "mapW": 28,
+   "mapH": 20,
+   "seed": 0,
+   "players": [
+    {
+     "color": "BLUE",
+     "name": "Spieler",
+     "factionId": "schattenkrone",
+     "isHuman": true,
+     "heroDefId": "varis_nachtwind",
+     "townName": "Dunkeldivan",
+     "startResources": {
+      "GOLD": 5000,
+      "WOOD": 20,
+      "ORE": 20
+     }
+    },
+    {
+     "color": "RED",
+     "name": "Glutlegion",
+     "factionId": "aschenpakt",
+     "isHuman": false,
+     "heroDefId": "malgar_souldrinker",
+     "townName": "Glutfeste",
+     "startResources": {
+      "GOLD": 5000,
+      "WOOD": 20,
+      "ORE": 20
+     }
+    }
+   ],
+   "proc": {
+    "goldMines": 2,
+    "sawmills": 2,
+    "orePits": 2,
+    "crystalMines": 1,
+    "gemMines": 1,
+    "aetherMines": 1,
+    "piles": 9,
+    "chests": 6,
+    "artifacts": 3,
+    "guards": 10,
+    "guardPowerBase": 120,
+    "guardPowerScale": 90
+   },
+   "dayLimit": null
+  },
+  {
+   "id": "grey_assault",
+   "name": "Der Graue Ansturm",
+   "description": "Die Graufurten brechen aus den Aschenbergen. Haltet die Lichtwacht – um jeden Preis.",
+   "mapW": 28,
+   "mapH": 20,
+   "seed": 0,
+   "players": [
+    {
+     "color": "BLUE",
+     "name": "Spieler",
+     "factionId": "sonnenbund",
+     "isHuman": true,
+     "heroDefId": "alaric_dawnblade",
+     "townName": "Lichtwacht",
+     "startResources": {
+      "GOLD": 5000,
+      "WOOD": 20,
+      "ORE": 20
+     }
+    },
+    {
+     "color": "RED",
+     "name": "Graufurten",
+     "factionId": "graufurten",
+     "isHuman": false,
+     "heroDefId": "krogh_blutfaust",
+     "townName": "Kriegshalle",
+     "startResources": {
+      "GOLD": 5000,
+      "WOOD": 20,
+      "ORE": 20
+     }
+    }
+   ],
+   "proc": {
+    "goldMines": 2,
+    "sawmills": 2,
+    "orePits": 2,
+    "crystalMines": 1,
+    "gemMines": 1,
+    "aetherMines": 1,
+    "piles": 9,
+    "chests": 6,
+    "artifacts": 3,
+    "guards": 10,
+    "guardPowerBase": 120,
+    "guardPowerScale": 90
+   },
+   "dayLimit": null
+  },
+  {
+   "id": "splitterfall_moore",
+   "name": "Die Moore von Splitterfall",
+   "description": "Sumpf-Archipel: Nur Brücken und schmale Furchen verbinden die Inseln. Die Träne der Ascha ruht auf der tiefsten Moorinsel – Grabwächter bewachen jede Brücke.",
+   "mapW": 19,
+   "mapH": 13,
+   "seed": 7,
+   "players": [
+    {
+     "color": "BLUE",
+     "name": "Spieler",
+     "factionId": "mistfall",
+     "isHuman": true,
+     "heroDefId": "varra_ashmoor",
+     "townName": "Düstermoor",
+     "startResources": {
+      "GOLD": 4000,
+      "WOOD": 15,
+      "ORE": 15
+     }
+    },
+    {
+     "color": "RED",
+     "name": "Lichtlegion",
+     "factionId": "sonnenbund",
+     "isHuman": false,
+     "heroDefId": "alaric_dawnblade",
+     "townName": "Lichtwacht",
+     "startResources": {
+      "GOLD": 4000,
+      "WOOD": 15,
+      "ORE": 15
+     }
+    }
+   ],
+   "proc": {
+    "goldMines": 2,
+    "sawmills": 1,
+    "orePits": 1,
+    "crystalMines": 2,
+    "gemMines": 1,
+    "aetherMines": 1,
+    "piles": 6,
+    "chests": 5,
+    "artifacts": 3,
+    "guards": 8,
+    "guardPowerBase": 130,
+    "guardPowerScale": 80
+   },
+   "dayLimit": null
+  },
+  {
+   "id": "dornengrenze_belagerung",
+   "name": "Belagerung der Dornengrenze",
+   "description": "Zwei Festungsstädte frontal gegenüber. Belagerungs-Timer: 7 Tage – wer bis dahin nicht siegt, verliert den Rückhalt der Dornenwacht.",
+   "mapW": 15,
+   "mapH": 15,
+   "seed": 11,
+   "players": [
+    {
+     "color": "BLUE",
+     "name": "Spieler",
+     "factionId": "thornwatch",
+     "isHuman": true,
+     "heroDefId": "elara_thornheart",
+     "townName": "Dornenfeste",
+     "startResources": {
+      "GOLD": 5000,
+      "WOOD": 20,
+      "ORE": 20
+     }
+    },
+    {
+     "color": "RED",
+     "name": "Glutlegion",
+     "factionId": "aschenpakt",
+     "isHuman": false,
+     "heroDefId": "vorgath_ashtooth",
+     "townName": "Aschenwall",
+     "startResources": {
+      "GOLD": 5000,
+      "WOOD": 20,
+      "ORE": 20
+     }
+    }
+   ],
+   "proc": {
+    "goldMines": 2,
+    "sawmills": 2,
+    "orePits": 2,
+    "crystalMines": 1,
+    "gemMines": 1,
+    "aetherMines": 1,
+    "piles": 5,
+    "chests": 4,
+    "artifacts": 2,
+    "guards": 7,
+    "guardPowerBase": 110,
+    "guardPowerScale": 75
+   },
+   "dayLimit": 7
+  },
+  {
+   "id": "staubzeit_versunkene_muehle",
+   "name": "Die versunkene Mühle",
+   "description": "Die Staubzeit-Bruderschaft erhebt Anspruch auf eine uralte Mühle im Gezeiten-Delta – Wellenreich will sie zurück. Erosion gegen Ebbe.",
+   "mapW": 17,
+   "mapH": 13,
+   "seed": 5,
+   "players": [
+    {
+     "color": "BLUE",
+     "name": "Spieler",
+     "factionId": "staubzeit",
+     "isHuman": true,
+     "heroDefId": "farid_sandgesicht",
+     "townName": "Griesmühle",
+     "startResources": {
+      "GOLD": 4200,
+      "WOOD": 15,
+      "ORE": 10
+     }
+    },
+    {
+     "color": "RED",
+     "name": "Perlenflotte",
+     "factionId": "wellenreich",
+     "isHuman": false,
+     "heroDefId": "kordan_wavebreaker",
+     "townName": "Perlenhafen",
+     "startResources": {
+      "GOLD": 4200,
+      "WOOD": 15,
+      "ORE": 10
+     }
+    }
+   ],
+   "proc": {
+    "goldMines": 2,
+    "sawmills": 1,
+    "orePits": 1,
+    "crystalMines": 1,
+    "gemMines": 2,
+    "aetherMines": 1,
+    "piles": 5,
+    "chests": 4,
+    "artifacts": 3,
+    "guards": 7,
+    "guardPowerBase": 115,
+    "guardPowerScale": 75
+   },
+   "dayLimit": null
+  },
+  {
+   "id": "erdharz_tiefe",
+   "name": "Die Erdharz-Tiefe",
+   "description": "Die Tunnelfeste der Erdharz-Bastion gegen die Glut des Aschenpakts: Verteidigung gegen Zeit.",
+   "mapW": 16,
+   "mapH": 12,
+   "seed": 23,
+   "players": [
+    {
+     "color": "BLUE",
+     "name": "Spieler",
+     "factionId": "erdharz",
+     "isHuman": true,
+     "heroDefId": "torben_steinvoigt",
+     "townName": "Tunnelfeste",
+     "startResources": {
+      "GOLD": 4500,
+      "WOOD": 15,
+      "ORE": 20
+     }
+    },
+    {
+     "color": "RED",
+     "name": "Glutlegion",
+     "factionId": "aschenpakt",
+     "isHuman": false,
+     "heroDefId": "vorgath_ashtooth",
+     "townName": "Schlackenberg",
+     "startResources": {
+      "GOLD": 5000,
+      "WOOD": 15,
+      "ORE": 15
+     }
+    }
+   ],
+   "proc": {
+    "goldMines": 2,
+    "sawmills": 1,
+    "orePits": 3,
+    "crystalMines": 2,
+    "gemMines": 1,
+    "aetherMines": 1,
+    "piles": 5,
+    "chests": 4,
+    "artifacts": 3,
+    "guards": 8,
+    "guardPowerBase": 120,
+    "guardPowerScale": 80
+   },
+   "dayLimit": 10
+  },
+  {
+   "id": "mistfall_awakening",
+   "name": "Erwachen im Nebel",
+   "description": "Düstermoor gegen Lichtwacht: Nebel gegen Glocken. Wer die Furten hält, formt die Woche.",
+   "mapW": 17,
+   "mapH": 13,
+   "seed": 3,
+   "players": [
+    {
+     "color": "BLUE",
+     "name": "Spieler",
+     "factionId": "mistfall",
+     "isHuman": true,
+     "heroDefId": "varra_ashmoor",
+     "townName": "Düstermoor",
+     "startResources": {
+      "GOLD": 4000,
+      "WOOD": 15,
+      "ORE": 15
+     }
+    },
+    {
+     "color": "RED",
+     "name": "Lichtlegion",
+     "factionId": "sonnenbund",
+     "isHuman": false,
+     "heroDefId": "alaric_dawnblade",
+     "townName": "Lichtwacht",
+     "startResources": {
+      "GOLD": 4000,
+      "WOOD": 15,
+      "ORE": 15
+     }
+    }
+   ],
+   "proc": {
+    "goldMines": 1,
+    "sawmills": 1,
+    "orePits": 1,
+    "crystalMines": 1,
+    "gemMines": 1,
+    "aetherMines": 1,
+    "piles": 5,
+    "chests": 4,
+    "artifacts": 2,
+    "guards": 6,
+    "guardPowerBase": 100,
+    "guardPowerScale": 70
+   },
+   "dayLimit": null
+  },
+  {
+   "id": "thornwatch_first_watch",
+   "name": "Erste Wacht",
+   "description": "Die Glutlegion steht vor Dornenwacht. Halte die Grenze, behüte die Haine.",
+   "mapW": 17,
+   "mapH": 13,
+   "seed": 5,
+   "players": [
+    {
+     "color": "BLUE",
+     "name": "Spieler",
+     "factionId": "thornwatch",
+     "isHuman": true,
+     "heroDefId": "elara_thornheart",
+     "townName": "Dornenwacht",
+     "startResources": {
+      "GOLD": 4000,
+      "WOOD": 15,
+      "ORE": 15
+     }
+    },
+    {
+     "color": "RED",
+     "name": "Glutlegion",
+     "factionId": "aschenpakt",
+     "isHuman": false,
+     "heroDefId": "malgar_souldrinker",
+     "townName": "Glutfeste",
+     "startResources": {
+      "GOLD": 4000,
+      "WOOD": 15,
+      "ORE": 15
+     }
+    }
+   ],
+   "proc": {
+    "goldMines": 1,
+    "sawmills": 1,
+    "orePits": 1,
+    "crystalMines": 1,
+    "gemMines": 1,
+    "aetherMines": 1,
+    "piles": 5,
+    "chests": 4,
+    "artifacts": 2,
+    "guards": 6,
+    "guardPowerBase": 100,
+    "guardPowerScale": 70
+   },
+   "dayLimit": null
+  },
+  {
+   "id": "twilight_borders",
+   "name": "Zwielichtmark",
+   "description": "Drei Banner an der alten Siegelfurt: Licht, Dornen – und die Flut aus dem Moor.",
+   "mapW": 21,
+   "mapH": 15,
+   "seed": 7,
+   "players": [
+    {
+     "color": "BLUE",
+     "name": "Spieler",
+     "factionId": "mistfall",
+     "isHuman": true,
+     "heroDefId": "varra_ashmoor",
+     "townName": "Düstermoor",
+     "startResources": {
+      "GOLD": 5000,
+      "WOOD": 20,
+      "ORE": 20
+     }
+    },
+    {
+     "color": "RED",
+     "name": "Lichtbanner",
+     "factionId": "sonnenbund",
+     "isHuman": false,
+     "heroDefId": "gereon_lightfist",
+     "townName": "Lichtwacht",
+     "startResources": {
+      "GOLD": 5000,
+      "WOOD": 20,
+      "ORE": 20
+     }
+    },
+    {
+     "color": "GREEN",
+     "name": "Grenzwacht",
+     "factionId": "thornwatch",
+     "isHuman": false,
+     "heroDefId": "corin_greenarrow",
+     "townName": "Dornenwacht",
+     "startResources": {
+      "GOLD": 5000,
+      "WOOD": 20,
+      "ORE": 20
+     }
+    }
+   ],
+   "proc": {
+    "goldMines": 2,
+    "sawmills": 2,
+    "orePits": 2,
+    "crystalMines": 1,
+    "gemMines": 1,
+    "aetherMines": 1,
+    "piles": 8,
+    "chests": 6,
+    "artifacts": 3,
+    "guards": 10,
+    "guardPowerBase": 130,
+    "guardPowerScale": 90
+   },
+   "dayLimit": 45
+  },
+  {
+   "id": "border_of_thorns",
+   "name": "Dornengrenze",
+   "description": "Nebelkult und Glutschwestern drängen die Wacht in die Zange. Vierzig Tage bis zum Frost.",
+   "mapW": 21,
+   "mapH": 15,
+   "seed": 11,
+   "players": [
+    {
+     "color": "BLUE",
+     "name": "Spieler",
+     "factionId": "thornwatch",
+     "isHuman": true,
+     "heroDefId": "elara_thornheart",
+     "townName": "Dornenwacht",
+     "startResources": {
+      "GOLD": 5000,
+      "WOOD": 20,
+      "ORE": 20
+     }
+    },
+    {
+     "color": "RED",
+     "name": "Nebelkult",
+     "factionId": "mistfall",
+     "isHuman": false,
+     "heroDefId": "morwen_duskwhisper",
+     "townName": "Nebelhort",
+     "startResources": {
+      "GOLD": 5000,
+      "WOOD": 20,
+      "ORE": 20
+     }
+    },
+    {
+     "color": "GREEN",
+     "name": "Glutschwestern",
+     "factionId": "aschenpakt",
+     "isHuman": false,
+     "heroDefId": "lilith_emberveil",
+     "townName": "Aschengrund",
+     "startResources": {
+      "GOLD": 5000,
+      "WOOD": 20,
+      "ORE": 20
+     }
+    }
+   ],
+   "proc": {
+    "goldMines": 2,
+    "sawmills": 2,
+    "orePits": 2,
+    "crystalMines": 1,
+    "gemMines": 1,
+    "aetherMines": 1,
+    "piles": 8,
+    "chests": 6,
+    "artifacts": 3,
+    "guards": 11,
+    "guardPowerBase": 140,
+    "guardPowerScale": 95
+   },
+   "dayLimit": 40
+  },
+  {
+   "id": "crown_of_shards",
+   "name": "Splitterkrone",
+   "description": "Vier Mächte vor den Ruinen von Splitterhöh. Fünfzig Tage, dann bricht das Dach.",
+   "mapW": 25,
+   "mapH": 17,
+   "seed": 13,
+   "players": [
+    {
+     "color": "BLUE",
+     "name": "Spieler",
+     "factionId": "mistfall",
+     "isHuman": true,
+     "heroDefId": "varra_ashmoor",
+     "townName": "Düstermoor",
+     "startResources": {
+      "GOLD": 7000,
+      "WOOD": 25,
+      "ORE": 25,
+      "CRYSTAL": 2
+     }
+    },
+    {
+     "color": "RED",
+     "name": "Morgenbanner",
+     "factionId": "sonnenbund",
+     "isHuman": false,
+     "heroDefId": "anselm_dawnsinger",
+     "townName": "Lichtwacht",
+     "startResources": {
+      "GOLD": 7000,
+      "WOOD": 25,
+      "ORE": 25,
+      "CRYSTAL": 2
+     }
+    },
+    {
+     "color": "GREEN",
+     "name": "Hainwacht",
+     "factionId": "thornwatch",
+     "isHuman": false,
+     "heroDefId": "hartwin_oakheart",
+     "townName": "Dornenwacht",
+     "startResources": {
+      "GOLD": 7000,
+      "WOOD": 25,
+      "ORE": 25,
+      "CRYSTAL": 2
+     }
+    },
+    {
+     "color": "YELLOW",
+     "name": "Glutgarde",
+     "factionId": "aschenpakt",
+     "isHuman": false,
+     "heroDefId": "rhazgar_firemaw",
+     "townName": "Glutfeste",
+     "startResources": {
+      "GOLD": 7000,
+      "WOOD": 25,
+      "ORE": 25,
+      "CRYSTAL": 2
+     }
+    }
+   ],
+   "proc": {
+    "goldMines": 3,
+    "sawmills": 3,
+    "orePits": 3,
+    "crystalMines": 2,
+    "gemMines": 2,
+    "aetherMines": 2,
+    "piles": 12,
+    "chests": 8,
+    "artifacts": 5,
+    "guards": 14,
+    "guardPowerBase": 160,
+    "guardPowerScale": 110
+   },
+   "dayLimit": 50
+  },
+  {
+   "id": "beacons_of_dawn",
+   "name": "Leuchtfeuer der letzten Tage",
+   "description": "Sieben Signaltürme, ein Bündnis, eine Flut aus den Gräbern. Sechzig Tage Öl.",
+   "mapW": 25,
+   "mapH": 17,
+   "seed": 17,
+   "players": [
+    {
+     "color": "BLUE",
+     "name": "Spieler",
+     "factionId": "thornwatch",
+     "isHuman": true,
+     "heroDefId": "elara_thornheart",
+     "townName": "Dornenwacht",
+     "startResources": {
+      "GOLD": 7000,
+      "WOOD": 25,
+      "ORE": 25,
+      "CRYSTAL": 2
+     }
+    },
+    {
+     "color": "RED",
+     "name": "Grabrunen",
+     "factionId": "mistfall",
+     "isHuman": false,
+     "heroDefId": "lysandra_palehand",
+     "townName": "Nebelhort",
+     "startResources": {
+      "GOLD": 7000,
+      "WOOD": 25,
+      "ORE": 25,
+      "CRYSTAL": 2
+     }
+    },
+    {
+     "color": "GREEN",
+     "name": "Rissherde",
+     "factionId": "aschenpakt",
+     "isHuman": false,
+     "heroDefId": "zephira_asheneye",
+     "townName": "Glutfeste",
+     "startResources": {
+      "GOLD": 7000,
+      "WOOD": 25,
+      "ORE": 25,
+      "CRYSTAL": 2
+     }
+    },
+    {
+     "color": "YELLOW",
+     "name": "Falkenorden",
+     "factionId": "sonnenbund",
+     "isHuman": false,
+     "heroDefId": "benedikt_falconshield",
+     "townName": "Lichtwacht",
+     "startResources": {
+      "GOLD": 7000,
+      "WOOD": 25,
+      "ORE": 25,
+      "CRYSTAL": 2
+     }
+    }
+   ],
+   "proc": {
+    "goldMines": 3,
+    "sawmills": 3,
+    "orePits": 3,
+    "crystalMines": 2,
+    "gemMines": 2,
+    "aetherMines": 2,
+    "piles": 12,
+    "chests": 8,
+    "artifacts": 5,
+    "guards": 16,
+    "guardPowerBase": 170,
+    "guardPowerScale": 115
+   },
+   "dayLimit": 60
+  }
+ ],
+ "creatures": [
+  {
+   "id": "sun_militia",
+   "name": "Milizsoldat",
+   "factionId": "sonnenbund",
+   "tier": 1,
+   "attack": 2,
+   "defense": 3,
+   "hp": 8
+  },
+  {
+   "id": "sun_archer",
+   "name": "Bogenschütze",
+   "factionId": "sonnenbund",
+   "tier": 2,
+   "attack": 4,
+   "defense": 4,
+   "hp": 10
+  },
+  {
+   "id": "sun_griffin_rider",
+   "name": "Greifenreiter",
+   "factionId": "sonnenbund",
+   "tier": 3,
+   "attack": 9,
+   "defense": 8,
+   "hp": 32
+  },
+  {
+   "id": "sun_paladin",
+   "name": "Paladin",
+   "factionId": "sonnenbund",
+   "tier": 4,
+   "attack": 15,
+   "defense": 15,
+   "hp": 85
+  },
+  {
+   "id": "sun_archangel",
+   "name": "Erzengel",
+   "factionId": "sonnenbund",
+   "tier": 5,
+   "attack": 26,
+   "defense": 24,
+   "hp": 190
+  },
+  {
+   "id": "sun_legionnaire",
+   "name": "Legionär",
+   "factionId": "sonnenbund",
+   "tier": 1,
+   "attack": 3,
+   "defense": 4,
+   "hp": 10
+  },
+  {
+   "id": "sun_marksman",
+   "name": "Meisterschütze",
+   "factionId": "sonnenbund",
+   "tier": 2,
+   "attack": 6,
+   "defense": 4,
+   "hp": 12
+  },
+  {
+   "id": "sun_royal_griffin",
+   "name": "Königsgrif",
+   "factionId": "sonnenbund",
+   "tier": 3,
+   "attack": 12,
+   "defense": 10,
+   "hp": 38
+  },
+  {
+   "id": "ash_imp",
+   "name": "Teufelsbrut",
+   "factionId": "aschenpakt",
+   "tier": 1,
+   "attack": 4,
+   "defense": 1,
+   "hp": 8
+  },
+  {
+   "id": "ash_sulfurblade",
+   "name": "Schwefelklinge",
+   "factionId": "aschenpakt",
+   "tier": 2,
+   "attack": 7,
+   "defense": 4,
+   "hp": 17
+  },
+  {
+   "id": "ash_hound",
+   "name": "Höllenhund",
+   "factionId": "aschenpakt",
+   "tier": 3,
+   "attack": 11,
+   "defense": 5,
+   "hp": 30
+  },
+  {
+   "id": "ash_succubus",
+   "name": "Sukkubus",
+   "factionId": "aschenpakt",
+   "tier": 4,
+   "attack": 14,
+   "defense": 12,
+   "hp": 70
+  },
+  {
+   "id": "ash_pitlord",
+   "name": "Grubenfürst",
+   "factionId": "aschenpakt",
+   "tier": 5,
+   "attack": 28,
+   "defense": 22,
+   "hp": 180
+  },
+  {
+   "id": "ash_familiar",
+   "name": "Vertrauter",
+   "factionId": "aschenpakt",
+   "tier": 1,
+   "attack": 4,
+   "defense": 2,
+   "hp": 8
+  },
+  {
+   "id": "ash_blade_master",
+   "name": "Klingenmeister",
+   "factionId": "aschenpakt",
+   "tier": 2,
+   "attack": 9,
+   "defense": 5,
+   "hp": 16
+  },
+  {
+   "id": "ash_cerberus",
+   "name": "Zerberus",
+   "factionId": "aschenpakt",
+   "tier": 3,
+   "attack": 13,
+   "defense": 6,
+   "hp": 30
+  },
+  {
+   "id": "n_wolf",
+   "name": "Wolf",
+   "factionId": "neutral",
+   "tier": 2,
+   "attack": 6,
+   "defense": 3,
+   "hp": 15
+  },
+  {
+   "id": "n_ogre",
+   "name": "Oger",
+   "factionId": "neutral",
+   "tier": 4,
+   "attack": 13,
+   "defense": 9,
+   "hp": 65
+  },
+  {
+   "id": "n_stonegiant",
+   "name": "Steinriese",
+   "factionId": "neutral",
+   "tier": 5,
+   "attack": 22,
+   "defense": 20,
+   "hp": 170
+  },
+  {
+   "id": "n_ancient_warden",
+   "name": "Uralter Wächter",
+   "factionId": "neutral",
+   "tier": 6,
+   "attack": 25,
+   "defense": 24,
+   "hp": 400
+  },
+  {
+   "id": "war_ballista",
+   "name": "Balliste",
+   "factionId": "war",
+   "tier": 0,
+   "attack": 10,
+   "defense": 10,
+   "hp": 150
+  },
+  {
+   "id": "war_tent",
+   "name": "Erste-Hilfe-Zelt",
+   "factionId": "war",
+   "tier": 0,
+   "attack": 0,
+   "defense": 5,
+   "hp": 100
+  },
+  {
+   "id": "war_catapult",
+   "name": "Katapult",
+   "factionId": "war",
+   "tier": 0,
+   "attack": 12,
+   "defense": 5,
+   "hp": 120
+  },
+  {
+   "id": "war_ammo",
+   "name": "Munitionswagen",
+   "factionId": "war",
+   "tier": 0,
+   "attack": 0,
+   "defense": 5,
+   "hp": 100
+  },
+  {
+   "id": "tide_impling",
+   "name": "Wellenwicht",
+   "factionId": "wellenreich",
+   "tier": 1,
+   "attack": 4,
+   "defense": 2,
+   "hp": 11
+  },
+  {
+   "id": "tide_skimmer",
+   "name": "Schaumgleiter",
+   "factionId": "wellenreich",
+   "tier": 2,
+   "attack": 5,
+   "defense": 3,
+   "hp": 16
+  },
+  {
+   "id": "tide_caller",
+   "name": "Flutenrufer",
+   "factionId": "wellenreich",
+   "tier": 3,
+   "attack": 9,
+   "defense": 8,
+   "hp": 34
+  },
+  {
+   "id": "tide_guardian",
+   "name": "Wellenwächter",
+   "factionId": "wellenreich",
+   "tier": 4,
+   "attack": 12,
+   "defense": 12,
+   "hp": 85
+  },
+  {
+   "id": "tide_leviathan",
+   "name": "Leviathan",
+   "factionId": "wellenreich",
+   "tier": 5,
+   "attack": 18,
+   "defense": 18,
+   "hp": 220
+  },
+  {
+   "id": "rune_imp",
+   "name": "Runenwicht",
+   "factionId": "himmelsschmiede",
+   "tier": 1,
+   "attack": 3,
+   "defense": 3,
+   "hp": 9
+  },
+  {
+   "id": "forge_cannon",
+   "name": "Feuerkanone",
+   "factionId": "himmelsschmiede",
+   "tier": 2,
+   "attack": 6,
+   "defense": 2,
+   "hp": 10
+  },
+  {
+   "id": "anvil_guard",
+   "name": "Ambosswache",
+   "factionId": "himmelsschmiede",
+   "tier": 3,
+   "attack": 7,
+   "defense": 10,
+   "hp": 34
+  },
+  {
+   "id": "war_golem",
+   "name": "Kriegsgolem",
+   "factionId": "himmelsschmiede",
+   "tier": 4,
+   "attack": 14,
+   "defense": 11,
+   "hp": 95
+  },
+  {
+   "id": "sky_colossus",
+   "name": "Himmelskoloss",
+   "factionId": "himmelsschmiede",
+   "tier": 5,
+   "attack": 19,
+   "defense": 18,
+   "hp": 240
+  },
+  {
+   "id": "n_reef_crawler",
+   "name": "Riffkrabbler",
+   "factionId": "neutral",
+   "tier": 2,
+   "attack": 5,
+   "defense": 4,
+   "hp": 16
+  },
+  {
+   "id": "n_storm_elemental",
+   "name": "Sturmelementar",
+   "factionId": "neutral",
+   "tier": 3,
+   "attack": 9,
+   "defense": 6,
+   "hp": 28
+  },
+  {
+   "id": "n_rune_wraith",
+   "name": "Runengeist",
+   "factionId": "neutral",
+   "tier": 3,
+   "attack": 11,
+   "defense": 5,
+   "hp": 24
+  },
+  {
+   "id": "n_abyss_devourer",
+   "name": "Abgrundverschlinger",
+   "factionId": "neutral",
+   "tier": 4,
+   "attack": 15,
+   "defense": 10,
+   "hp": 90
+  },
+  {
+   "id": "n_rune_behemoth",
+   "name": "Runenunhold",
+   "factionId": "neutral",
+   "tier": 4,
+   "attack": 12,
+   "defense": 13,
+   "hp": 100
+  },
+  {
+   "id": "n_maelstrom_titan",
+   "name": "Strudeltitan",
+   "factionId": "neutral",
+   "tier": 5,
+   "attack": 20,
+   "defense": 18,
+   "hp": 250
+  },
+  {
+   "id": "cult_cinderling",
+   "name": "Glutling",
+   "factionId": "drachenkult",
+   "tier": 1,
+   "attack": 4,
+   "defense": 2,
+   "hp": 7
+  },
+  {
+   "id": "cult_drake_hatchling",
+   "name": "Drachenbrut",
+   "factionId": "drachenkult",
+   "tier": 2,
+   "attack": 6,
+   "defense": 4,
+   "hp": 13
+  },
+  {
+   "id": "cult_emberdrake",
+   "name": "Glutdrake",
+   "factionId": "drachenkult",
+   "tier": 3,
+   "attack": 10,
+   "defense": 6,
+   "hp": 26
+  },
+  {
+   "id": "cult_magma_colossus",
+   "name": "Magmakoloss",
+   "factionId": "drachenkult",
+   "tier": 4,
+   "attack": 14,
+   "defense": 9,
+   "hp": 82
+  },
+  {
+   "id": "cult_ash_dragon",
+   "name": "Aschedrache",
+   "factionId": "drachenkult",
+   "tier": 5,
+   "attack": 22,
+   "defense": 12,
+   "hp": 210
+  },
+  {
+   "id": "myco_sporeling",
+   "name": "Sporenling",
+   "factionId": "pilzwald",
+   "tier": 1,
+   "attack": 2,
+   "defense": 4,
+   "hp": 9
+  },
+  {
+   "id": "myco_thorn_cap",
+   "name": "Stachelkappe",
+   "factionId": "pilzwald",
+   "tier": 2,
+   "attack": 5,
+   "defense": 5,
+   "hp": 14
+  },
+  {
+   "id": "myco_spore_archer",
+   "name": "Sporenschütze",
+   "factionId": "pilzwald",
+   "tier": 3,
+   "attack": 8,
+   "defense": 6,
+   "hp": 26
+  },
+  {
+   "id": "myco_bloat_colossus",
+   "name": "Schwellkoloss",
+   "factionId": "pilzwald",
+   "tier": 4,
+   "attack": 12,
+   "defense": 11,
+   "hp": 92
+  },
+  {
+   "id": "myco_deep_dreamer",
+   "name": "Tiefenträumer",
+   "factionId": "pilzwald",
+   "tier": 5,
+   "attack": 14,
+   "defense": 20,
+   "hp": 235
+  },
+  {
+   "id": "n_scarab_swarm",
+   "name": "Skarabäenschwarm",
+   "factionId": "neutral",
+   "tier": 2,
+   "attack": 6,
+   "defense": 2,
+   "hp": 13
+  },
+  {
+   "id": "n_spore_horror",
+   "name": "Sporengrauen",
+   "factionId": "neutral",
+   "tier": 3,
+   "attack": 9,
+   "defense": 6,
+   "hp": 26
+  },
+  {
+   "id": "n_lava_golem",
+   "name": "Lavagolem",
+   "factionId": "neutral",
+   "tier": 4,
+   "attack": 14,
+   "defense": 10,
+   "hp": 88
+  },
+  {
+   "id": "n_amber_djinn",
+   "name": "Bernsteindschinn",
+   "factionId": "neutral",
+   "tier": 4,
+   "attack": 16,
+   "defense": 9,
+   "hp": 70
+  },
+  {
+   "id": "n_ignarok",
+   "name": "Ignarok der Glutfürst",
+   "factionId": "neutral",
+   "tier": 6,
+   "attack": 30,
+   "defense": 20,
+   "hp": 420
+  },
+  {
+   "id": "n_mycelia",
+   "name": "Mycelia die Urmutter",
+   "factionId": "neutral",
+   "tier": 6,
+   "attack": 26,
+   "defense": 24,
+   "hp": 480
+  },
+  {
+   "id": "schatten_knecht",
+   "name": "Schattenknecht",
+   "factionId": "schattenkrone",
+   "tier": 1,
+   "attack": 3,
+   "defense": 3,
+   "hp": 9
+  },
+  {
+   "id": "schatten_spinnenbrut",
+   "name": "Spinnenbrut",
+   "factionId": "schattenkrone",
+   "tier": 2,
+   "attack": 6,
+   "defense": 5,
+   "hp": 16
+  },
+  {
+   "id": "schatten_nachtklinge",
+   "name": "Nachtklinge",
+   "factionId": "schattenkrone",
+   "tier": 3,
+   "attack": 10,
+   "defense": 8,
+   "hp": 30
+  },
+  {
+   "id": "schatten_minotaur",
+   "name": "Schattenminotaur",
+   "factionId": "schattenkrone",
+   "tier": 4,
+   "attack": 16,
+   "defense": 13,
+   "hp": 80
+  },
+  {
+   "id": "schatten_hydra",
+   "name": "Nebelhydra",
+   "factionId": "schattenkrone",
+   "tier": 5,
+   "attack": 26,
+   "defense": 22,
+   "hp": 200
+  },
+  {
+   "id": "grau_kobold",
+   "name": "Graukobold",
+   "factionId": "graufurten",
+   "tier": 1,
+   "attack": 4,
+   "defense": 2,
+   "hp": 10
+  },
+  {
+   "id": "grau_orc",
+   "name": "Orkriemer",
+   "factionId": "graufurten",
+   "tier": 2,
+   "attack": 7,
+   "defense": 5,
+   "hp": 18
+  },
+  {
+   "id": "grau_warg",
+   "name": "Wargreiter",
+   "factionId": "graufurten",
+   "tier": 3,
+   "attack": 11,
+   "defense": 6,
+   "hp": 30
+  },
+  {
+   "id": "grau_blutorke",
+   "name": "Blutorke",
+   "factionId": "graufurten",
+   "tier": 4,
+   "attack": 17,
+   "defense": 12,
+   "hp": 90
+  },
+  {
+   "id": "grau_behemoth",
+   "name": "Graubehemoth",
+   "factionId": "graufurten",
+   "tier": 5,
+   "attack": 30,
+   "defense": 20,
+   "hp": 210
+  },
+  {
+   "id": "arkan_schueler",
+   "name": "Arkanschüler",
+   "factionId": "arkanturn",
+   "tier": 1,
+   "attack": 2,
+   "defense": 3,
+   "hp": 8
+  },
+  {
+   "id": "arkan_golem",
+   "name": "Runengolem",
+   "factionId": "arkanturn",
+   "tier": 2,
+   "attack": 5,
+   "defense": 9,
+   "hp": 20
+  },
+  {
+   "id": "arkan_genie",
+   "name": "Dschinn",
+   "factionId": "arkanturn",
+   "tier": 3,
+   "attack": 9,
+   "defense": 9,
+   "hp": 30
+  },
+  {
+   "id": "arkan_sturmelementar",
+   "name": "Sturmelementar",
+   "factionId": "arkanturn",
+   "tier": 4,
+   "attack": 12,
+   "defense": 11,
+   "hp": 75
+  },
+  {
+   "id": "arkan_titan",
+   "name": "Arkantitan",
+   "factionId": "arkanturn",
+   "tier": 5,
+   "attack": 28,
+   "defense": 24,
+   "hp": 220
+  },
+  {
+   "id": "staub_sandlaeufer",
+   "name": "Sandläufer",
+   "factionId": "staubzeit",
+   "tier": 1,
+   "attack": 4,
+   "defense": 3,
+   "hp": 8
+  },
+  {
+   "id": "staub_rostkrieger",
+   "name": "Rostkrieger",
+   "factionId": "staubzeit",
+   "tier": 2,
+   "attack": 6,
+   "defense": 6,
+   "hp": 16
+  },
+  {
+   "id": "staub_muehlsteinwaechter",
+   "name": "Mühlsteinwächter",
+   "factionId": "staubzeit",
+   "tier": 3,
+   "attack": 8,
+   "defense": 11,
+   "hp": 35
+  },
+  {
+   "id": "staub_verfallsschwarm",
+   "name": "Verfallsschwarm",
+   "factionId": "staubzeit",
+   "tier": 4,
+   "attack": 12,
+   "defense": 9,
+   "hp": 55
+  },
+  {
+   "id": "staub_zermalmer",
+   "name": "Zeitzermalmer",
+   "factionId": "staubzeit",
+   "tier": 5,
+   "attack": 18,
+   "defense": 16,
+   "hp": 205
+  },
+  {
+   "id": "mond_mondkalb",
+   "name": "Mondkalb",
+   "factionId": "mondbastion",
+   "tier": 1,
+   "attack": 3,
+   "defense": 4,
+   "hp": 9
+  },
+  {
+   "id": "mond_flutmagd",
+   "name": "Flutmagd",
+   "factionId": "mondbastion",
+   "tier": 2,
+   "attack": 5,
+   "defense": 6,
+   "hp": 15
+  },
+  {
+   "id": "mond_gezeitenritter",
+   "name": "Gezeitenritter",
+   "factionId": "mondbastion",
+   "tier": 3,
+   "attack": 9,
+   "defense": 9,
+   "hp": 30
+  },
+  {
+   "id": "mond_silberfalke",
+   "name": "Silberfalke",
+   "factionId": "mondbastion",
+   "tier": 4,
+   "attack": 13,
+   "defense": 10,
+   "hp": 50
+  },
+  {
+   "id": "mond_lunarkoenigin",
+   "name": "Lunarkönigin",
+   "factionId": "mondbastion",
+   "tier": 5,
+   "attack": 15,
+   "defense": 19,
+   "hp": 225
+  },
+  {
+   "id": "boss_scylla",
+   "name": "Scylla aus der Seeenge",
+   "factionId": "neutral",
+   "tier": 6,
+   "attack": 28,
+   "defense": 24,
+   "hp": 480
+  },
+  {
+   "id": "boss_fenrisdieb",
+   "name": "Fenrisdieb",
+   "factionId": "neutral",
+   "tier": 6,
+   "attack": 30,
+   "defense": 20,
+   "hp": 400
+  },
+  {
+   "id": "boss_rostflachsensee",
+   "name": "Der Rost von Flachsensee",
+   "factionId": "neutral",
+   "tier": 6,
+   "attack": 24,
+   "defense": 30,
+   "hp": 520
+  },
+  {
+   "id": "boss_vulkar",
+   "name": "Aschenbestie Vulkar",
+   "factionId": "neutral",
+   "tier": 6,
+   "attack": 27,
+   "defense": 22,
+   "hp": 460
+  },
+  {
+   "id": "erdharz_glimmerkriecher",
+   "name": "Glimmerkriecher",
+   "factionId": "erdharz",
+   "tier": 1,
+   "attack": 3,
+   "defense": 5,
+   "hp": 10
+  },
+  {
+   "id": "erdharz_harzpiknier",
+   "name": "Harzpiknier",
+   "factionId": "erdharz",
+   "tier": 2,
+   "attack": 5,
+   "defense": 9,
+   "hp": 22
+  },
+  {
+   "id": "erdharz_tunnelfoerderer",
+   "name": "Tunnelförderer",
+   "factionId": "erdharz",
+   "tier": 3,
+   "attack": 7,
+   "defense": 13,
+   "hp": 42
+  },
+  {
+   "id": "erdharz_kristallwacht",
+   "name": "Kristallwacht",
+   "factionId": "erdharz",
+   "tier": 4,
+   "attack": 10,
+   "defense": 15,
+   "hp": 68
+  },
+  {
+   "id": "erdharz_bergkolloss",
+   "name": "Bergkolloss",
+   "factionId": "erdharz",
+   "tier": 5,
+   "attack": 16,
+   "defense": 24,
+   "hp": 280
+  },
+  {
+   "id": "mistfall_wisp",
+   "name": "Nebelgeist",
+   "factionId": "mistfall",
+   "tier": 1,
+   "attack": 3,
+   "defense": 3,
+   "hp": 7
+  },
+  {
+   "id": "mistfall_bone_archer",
+   "name": "Knochenschütze",
+   "factionId": "mistfall",
+   "tier": 2,
+   "attack": 6,
+   "defense": 5,
+   "hp": 11
+  },
+  {
+   "id": "mistfall_gravewight",
+   "name": "Grabwächter",
+   "factionId": "mistfall",
+   "tier": 3,
+   "attack": 9,
+   "defense": 8,
+   "hp": 26
+  },
+  {
+   "id": "mistfall_dread_knight",
+   "name": "Schattenritter",
+   "factionId": "mistfall",
+   "tier": 4,
+   "attack": 13,
+   "defense": 11,
+   "hp": 85
+  },
+  {
+   "id": "mistfall_mist_lord",
+   "name": "Nebellord",
+   "factionId": "mistfall",
+   "tier": 5,
+   "attack": 20,
+   "defense": 13,
+   "hp": 210
+  },
+  {
+   "id": "thornwatch_scout",
+   "name": "Grünwart",
+   "factionId": "thornwatch",
+   "tier": 1,
+   "attack": 3,
+   "defense": 2,
+   "hp": 7
+  },
+  {
+   "id": "thornwatch_thorn_archer",
+   "name": "Dornenschütze",
+   "factionId": "thornwatch",
+   "tier": 2,
+   "attack": 7,
+   "defense": 4,
+   "hp": 8
+  },
+  {
+   "id": "thornwatch_stag_rider",
+   "name": "Hirschreiter",
+   "factionId": "thornwatch",
+   "tier": 3,
+   "attack": 10,
+   "defense": 7,
+   "hp": 24
+  },
+  {
+   "id": "thornwatch_forest_guardian",
+   "name": "Waldschrat",
+   "factionId": "thornwatch",
+   "tier": 4,
+   "attack": 11,
+   "defense": 12,
+   "hp": 90
+  },
+  {
+   "id": "thornwatch_wild_hunt_lord",
+   "name": "Herr der Wilden Jagd",
+   "factionId": "thornwatch",
+   "tier": 5,
+   "attack": 19,
+   "defense": 14,
+   "hp": 190
+  },
+  {
+   "id": "n_bandit",
+   "name": "Wegelagerer",
+   "factionId": "neutral",
+   "tier": 2,
+   "attack": 6,
+   "defense": 4,
+   "hp": 15
+  },
+  {
+   "id": "n_harpy",
+   "name": "Harpyie",
+   "factionId": "neutral",
+   "tier": 2,
+   "attack": 7,
+   "defense": 4,
+   "hp": 12
+  },
+  {
+   "id": "n_gargoyle",
+   "name": "Gargoyle",
+   "factionId": "neutral",
+   "tier": 3,
+   "attack": 8,
+   "defense": 9,
+   "hp": 26
+  },
+  {
+   "id": "n_troll",
+   "name": "Troll",
+   "factionId": "neutral",
+   "tier": 4,
+   "attack": 12,
+   "defense": 12,
+   "hp": 95
+  },
+  {
+   "id": "n_frost_wyrm",
+   "name": "Frostwyrm",
+   "factionId": "neutral",
+   "tier": 4,
+   "attack": 14,
+   "defense": 9,
+   "hp": 70
+  },
+  {
+   "id": "n_elder_treant",
+   "name": "Uralter Treant",
+   "factionId": "neutral",
+   "tier": 5,
+   "attack": 16,
+   "defense": 18,
+   "hp": 240
+  }
+ ]
+}

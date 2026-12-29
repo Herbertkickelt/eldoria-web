@@ -1,0 +1,20 @@
+{
+  "name": "eldoria-web",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Eldoria 3D-Weltkarte – WebGL/Three.js",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview --host",
+    "test": "node scripts/test-mapgen.mjs && node scripts/test-structures.mjs && node scripts/test-scene.mjs && node scripts/test-glsl.mjs"
+  },
+  "dependencies": {
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "@shaderfrog/glsl-parser": "^7.0.1",
+    "vite": "^7.0.0"
+  }
+}
